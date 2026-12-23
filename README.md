@@ -21,7 +21,7 @@ Tilewise TV puts a crossword tile game on your Android TV. Two to four people jo
 ### The proper game
 
 - **Official rules:** The same rules, scoring, 50-point bonus and end-game counting as Tilewise on the phone.
-- **Every English word built in:** A list of 247,842 words with short meanings, UK and US spellings, all stored on the TV.
+- **A full English word list built in:** A list of 247,842 words with short meanings, UK and US spellings, all stored on the TV.
 - **Check words or challenge them:** Let the TV refuse words that aren't allowed, or play anything and leave the others to challenge it.
 - **Eight boards and two clocks:** From a quick 11 by 11 to a giant 21 by 21, with a new random one whenever you like. Add a clock for the whole game or for each turn.
 
