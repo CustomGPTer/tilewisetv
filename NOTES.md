@@ -1,7 +1,10 @@
-Tilewise TV 1.0.2
+Tilewise TV 1.0.3: steadier phones, and games that wait for you.
 
-- Join with a name the TV already knows, from a phone it doesn't, and it now asks "Is this you?". Say yes and you keep your seat, results, colour and picture.
-- This stops a second player with the same name appearing when the router gives the TV a new address, or when you change phone.
-- If two people share a name, it shows each one's picture and games so you can pick the right one.
+- **Lost phones are noticed quickly.** If a phone drops off the Wi-Fi, the TV and the phone both know within about eight seconds, and it keeps trying until it's back in its seat.
+- **Nothing is lost behind the TV's own boxes.** If voice search or the power menu comes up over a game, the game waits until you carry on.
 
-Android TV, Google TV or Fire TV with Android 8 or later. Installs over any earlier version and keeps your games, results and settings. No adverts, nothing to buy and no account.
+Everything saved on the TV stays when you update.
+
+Android TV, Google TV or Fire TV, Android 8 or later. Free, with no adverts and no tracking.
+
+Details and downloads: https://torusapps.com/tilewisetv/
