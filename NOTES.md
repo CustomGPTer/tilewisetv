@@ -1,7 +1,9 @@
-Tilewise TV 1.0.3: steadier phones, and games that wait for you.
+Tilewise TV 1.0.4: put right for people joining on an older phone.
 
-- **Lost phones are noticed quickly.** If a phone drops off the Wi-Fi, the TV and the phone both know within about eight seconds, and it keeps trying until it's back in its seat.
-- **Nothing is lost behind the TV's own boxes.** If voice search or the power menu comes up over a game, the game waits until you carry on.
+- Phones with an older browser show the board again. It was missing.
+- The pictures to choose from are the right size on those phones.
+
+It affected iPhones that stop at iOS 15, such as the 6s and 7, and Android browsers from before late 2022. Nothing changes on newer phones or on the TV.
 
 Everything saved on the TV stays when you update.
 
